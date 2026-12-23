@@ -1,0 +1,8 @@
+[
+  { "id": 1, "question": "30 Kasım'da toplam ciro kaç TL?", "sql": "SELECT SUM(revenue) FROM daily_totals WHERE sale_date = '2026-11-30'" },
+  { "id": 2, "question": "30 Kasım'da en çok ciro yapan dükkân hangisi?", "sql": "SELECT shop_name FROM daily_totals WHERE sale_date = '2026-11-30' ORDER BY revenue DESC LIMIT 1" },
+  { "id": 3, "question": "Kasım ayında kaç ürün satıldı (iade düşülmüş)?", "sql": "SELECT SUM(items) FROM daily_totals" },
+  { "id": 4, "question": "Kasım'da adet olarak en çok satan ürün hangisi?", "sql": "SELECT product FROM clean_sales GROUP BY product ORDER BY SUM(qty) DESC LIMIT 1" },
+  { "id": 5, "question": "Kasım'da kaç iade satırı var?", "sql": "SELECT COUNT(*) FROM clean_sales WHERE qty < 0" },
+  { "id": 6, "question": "Cirosu en yüksek gün hangisi?", "sql": "SELECT sale_date FROM daily_totals GROUP BY sale_date ORDER BY SUM(revenue) DESC LIMIT 1" }
+]
