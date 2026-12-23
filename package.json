@@ -1,0 +1,17 @@
+{
+  "name": "kahve-satis-raporu",
+  "version": "1.0.0",
+  "description": "Örnek kahve dükkânı verisiyle günlük satış özeti, veri kontrolü ve asistan cevabı testi",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "seed": "node --disable-warning=ExperimentalWarning src/seed.js",
+    "report": "node --disable-warning=ExperimentalWarning src/report.js",
+    "evaluate": "node --disable-warning=ExperimentalWarning src/evaluate.js",
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "private": true
+}
